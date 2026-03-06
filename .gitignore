@@ -1,0 +1,26 @@
+这是一个非常标准的 Python 项目 .gitignore 文件
+
+它的作用是告诉 Git：下面这些文件是我本地产生的垃圾，不要传到 GitHub 上！
+
+Python 缓存
+
+pycache/
+*.py[cod]
+*$py.class
+
+虚拟环境
+
+.env
+.venv
+env/
+venv/
+ENV/
+
+我们自己生成的 AI 提示词文件（不应该提交到代码库里）
+
+ai_context.txt
+
+编辑器配置 (比如 VSCode 或 PyCharm 的配置)
+
+.idea/
+.vscode/
